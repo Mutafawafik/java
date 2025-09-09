@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="topbar">
+            <h1 class="title">Quiz Demo</h1>
+            <div class="info">
+                <div class="stat">Time: <span id="quiz-timer">02:00</span></div>
+                <a href="index.html" class="btn secondary">Back to Game</a>
+            </div>
+        </header>
+        <main>
+            <div id="quiz-card" class="modal-content">
+                <div id="q-text"></div>
+                <div id="q-choices" style="margin-top:10px; display:grid; gap:8px;"></div>
+                <div style="margin-top:10px; display:flex; gap:8px; justify-content:flex-end;">
+                    <button id="next" class="btn">Next</button>
+                </div>
+                <div style="margin-top:10px;">
+                    Score: <span id="quiz-score">0</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
+
+

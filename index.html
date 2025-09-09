@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app">
+        <header class="topbar">
+            <h1 class="title">Memory Game</h1>
+            <div class="info">
+                <div class="stat"><span id="timer">05:00</span></div>
+                <div class="stat">Moves: <span id="moves">0</span></div>
+                <button id="restart" class="btn">Restart</button>
+                <a href="quiz.html" class="btn secondary">Quiz Demo</a>
+            </div>
+        </header>
+
+        <main>
+            <div id="grid" class="grid"></div>
+        </main>
+    </div>
+
+    <div id="result-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Game Over</h2>
+            <p>Time: <span id="final-time">00:00</span></p>
+            <p>Moves: <span id="final-moves">0</span></p>
+            <p>Rating: <span id="final-stars" class="stars"></span></p>
+            <div class="modal-actions">
+                <button id="play-again" class="btn">Play Again</button>
+                <button id="close-modal" class="btn secondary">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
+
